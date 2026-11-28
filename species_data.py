@@ -32,14 +32,13 @@ PLANETS_SPECIES = {
 }
 
 CUSTOM_COLOURS = {
-    "green": (72,205,98),
-    "purple":(165,85,225),
-    "blue":(70,150,240),
-    "yellow":(240,205,60),
-    "red":(220,70,75),
-    "orange":(240,130,50),
-    "pink":(255, 105, 180),
-
+    "green": (45, 215, 75),
+    "purple": (165, 65, 245),
+    "blue": (45, 135, 255),
+    "yellow": (250, 230, 40),
+    "red": (235, 45, 45),
+    "orange": (255, 145, 20),
+    "pink": (255, 125, 210),
 }
 
 def generate_alien_name():

@@ -24,10 +24,10 @@ def load_part(filename):
     return None
 
 def tint_surface(surface, rgb_colour):
-    tinted = surface.copy()
+    tinted = pygame.transform.grayscale(surface).convert_alpha()
     tint_layer = pygame.Surface(tinted.get_size(), pygame.SRCALPHA)
     tint_layer.fill((*rgb_colour, 255))
-    tinted.blit(tint_layer, (0,0), special_flags = pygame.BLEND_RGBA_MULT)
+    tinted.blit(tint_layer, (0, 0), special_flags=pygame.BLEND_RGBA_MULT)
     return tinted
 
 def fallback_support(canvas,category,value,rgb):

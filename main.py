@@ -710,10 +710,12 @@ async def main():
 
                     if stamped_ink is not None:
                         ink_image = ink_approved_image if stamped_ink == "APPROVED" else ink_denied_image
-                        passport_surface.blit(ink_image, (doc_width - 190, doc_height - 90))
+                        passport_surface.blit(ink_image, (doc_width - 180, doc_height - 90))
 
                 else:
-                    title_text = small_font.render("GALACTIC PASSPORT", True, "black")
+                    doc_header = "STUDENT ID CARD" if current_alien.doc_type == "STUDENT ID" else "GALACTIC PASSPORT"
+                    title_color = (180, 40, 55) if current_alien.doc_type == "STUDENT ID" else "black"
+                    title_text = small_font.render(doc_header, True, title_color)
                     passport_surface.blit(title_text, (87, 20))
                     passport_surface.blit(mini_photo, (22, 68))
                     passport_surface.blit(field_font.render("CLASS : TRANSIT", True, (30, 34, 42)), (155, 50))
@@ -732,7 +734,7 @@ async def main():
 
                     if stamped_ink is not None:
                         ink_image = ink_approved_image if stamped_ink == "APPROVED" else ink_denied_image
-                        passport_surface.blit(ink_image, (185, 220))
+                        passport_surface.blit(ink_image, (160, 240))
 
                 x_button_close_rect = pygame.Rect(doc_width - 45, 10, 25, 25)
                 global_close_button = x_button_close_rect.move(passport_rect.x, passport_rect.y)
