@@ -12,7 +12,6 @@ Your job is to inspect every alien arriving at the border booth and decide if th
 
 - At the start of each day, the **Daily Rules** folder opens automatically on the right side of the screen. The **Galactic Bestiary** (B) is behind the Daily Rules panel, so close Daily Rules first (press (R) or click the folder icon) whenever you want to open and read the Bestiary.(I recommend staying with the Bestiary open so you can see the species).
 
-**DENY the alien if ANY of the following is wrong:**
 - you have 4 situations where you should deny:
 - if the alien has another type of document, like student id or id card, those are not accepted, just the galactic passport is accepted
 - if the alien has a passport that's expired, current year is 2026 so everything under you have to deny(especially if it's 2026, it's considered expired)
